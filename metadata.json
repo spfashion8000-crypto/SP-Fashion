@@ -1,0 +1,8 @@
+{
+  "name": "SP Fashion Manager",
+  "description": "Professional shop management for SP Fashion.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
